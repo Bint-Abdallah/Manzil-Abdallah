@@ -2,7 +2,7 @@
   "expo": {
     "name": "Manzil Abdallah",
     "slug": "Quran",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "orientation": "portrait",
     "icon": "./assets/images/logoMA.png",
     "scheme": "manzil-abdallah",
@@ -10,8 +10,8 @@
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.fantabintabdallah.Quran",
-      "buildNumber": "2",
+      "bundleIdentifier": "com.fanta.manzilabdallah",
+      "buildNumber": "3",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
         "NSLocationWhenInUseUsageDescription": "Manzil Abdallah uses your location to calculate accurate prayer times and Qibla direction based on your geographic position. For example, your coordinates are used to determine the exact sunrise, sunset, and prayer schedules for your current city.",
