@@ -1,0 +1,800 @@
+[
+  {
+    "id": 1,
+    "name_ar": "الفاتحة",
+    "name_en": "Al-Fatiha",
+    "type": "Mecquoise",
+    "total_verses": 7
+  },
+  {
+    "id": 2,
+    "name_ar": "البقرة",
+    "name_en": "Al-Baqarah",
+    "type": "Médinoise",
+    "total_verses": 286
+  },
+  {
+    "id": 3,
+    "name_ar": "آل عمران",
+    "name_en": "Al-Imran",
+    "type": "Médinoise",
+    "total_verses": 200
+  },
+  {
+    "id": 4,
+    "name_ar": "النساء",
+    "name_en": "An-Nisa",
+    "type": "Médinoise",
+    "total_verses": 176
+  },
+  {
+    "id": 5,
+    "name_ar": "المائدة",
+    "name_en": "Al-Ma'idah",
+    "type": "Médinoise",
+    "total_verses": 120
+  },
+  {
+    "id": 6,
+    "name_ar": "الأنعام",
+    "name_en": "Al-An'am",
+    "type": "Mecquoise",
+    "total_verses": 165
+  },
+  {
+    "id": 7,
+    "name_ar": "الأعراف",
+    "name_en": "Al-A'raf",
+    "type": "Mecquoise",
+    "total_verses": 206
+  },
+  {
+    "id": 8,
+    "name_ar": "الأنفال",
+    "name_en": "Al-Anfal",
+    "type": "Médinoise",
+    "total_verses": 75
+  },
+  {
+    "id": 9,
+    "name_ar": "التوبة",
+    "name_en": "At-Tawbah",
+    "type": "Médinoise",
+    "total_verses": 129
+  },
+  {
+    "id": 10,
+    "name_ar": "يونس",
+    "name_en": "Yunus",
+    "type": "Mecquoise",
+    "total_verses": 109
+  },
+  {
+    "id": 11,
+    "name_ar": "هود",
+    "name_en": "Hud",
+    "type": "Mecquoise",
+    "total_verses": 123
+  },
+  {
+    "id": 12,
+    "name_ar": "يوسف",
+    "name_en": "Yusuf",
+    "type": "Mecquoise",
+    "total_verses": 111
+  },
+  {
+    "id": 13,
+    "name_ar": "الرعد",
+    "name_en": "Ar-Ra'd",
+    "type": "Médinoise",
+    "total_verses": 43
+  },
+  {
+    "id": 14,
+    "name_ar": "إبراهيم",
+    "name_en": "Ibrahim",
+    "type": "Mecquoise",
+    "total_verses": 52
+  },
+  {
+    "id": 15,
+    "name_ar": "الحجر",
+    "name_en": "Al-Hijr",
+    "type": "Mecquoise",
+    "total_verses": 99
+  },
+  {
+    "id": 16,
+    "name_ar": "النحل",
+    "name_en": "An-Nahl",
+    "type": "Mecquoise",
+    "total_verses": 128
+  },
+  {
+    "id": 17,
+    "name_ar": "الإسراء",
+    "name_en": "Al-Isra",
+    "type": "Mecquoise",
+    "total_verses": 111
+  },
+  {
+    "id": 18,
+    "name_ar": "الكهف",
+    "name_en": "Al-Kahf",
+    "type": "Mecquoise",
+    "total_verses": 110
+  },
+  {
+    "id": 19,
+    "name_ar": "مريم",
+    "name_en": "Maryam",
+    "type": "Mecquoise",
+    "total_verses": 98
+  },
+  {
+    "id": 20,
+    "name_ar": "طه",
+    "name_en": "Ta-Ha",
+    "type": "Mecquoise",
+    "total_verses": 135
+  },
+  {
+    "id": 21,
+    "name_ar": "الأنبياء",
+    "name_en": "Al-Anbiya",
+    "type": "Mecquoise",
+    "total_verses": 112
+  },
+  {
+    "id": 22,
+    "name_ar": "الحج",
+    "name_en": "Al-Hajj",
+    "type": "Médinoise",
+    "total_verses": 78
+  },
+  {
+    "id": 23,
+    "name_ar": "المؤمنون",
+    "name_en": "Al-Mu'minun",
+    "type": "Mecquoise",
+    "total_verses": 118
+  },
+  {
+    "id": 24,
+    "name_ar": "النور",
+    "name_en": "An-Nur",
+    "type": "Médinoise",
+    "total_verses": 64
+  },
+  {
+    "id": 25,
+    "name_ar": "الفرقان",
+    "name_en": "Al-Furqan",
+    "type": "Mecquoise",
+    "total_verses": 77
+  },
+  {
+    "id": 26,
+    "name_ar": "الشعراء",
+    "name_en": "Ash-Shu'ara",
+    "type": "Mecquoise",
+    "total_verses": 227
+  },
+  {
+    "id": 27,
+    "name_ar": "النمل",
+    "name_en": "An-Naml",
+    "type": "Mecquoise",
+    "total_verses": 93
+  },
+  {
+    "id": 28,
+    "name_ar": "القصص",
+    "name_en": "Al-Qasas",
+    "type": "Mecquoise",
+    "total_verses": 88
+  },
+  {
+    "id": 29,
+    "name_ar": "العنكبوت",
+    "name_en": "Al-Ankabut",
+    "type": "Mecquoise",
+    "total_verses": 69
+  },
+  {
+    "id": 30,
+    "name_ar": "الروم",
+    "name_en": "Ar-Rum",
+    "type": "Mecquoise",
+    "total_verses": 60
+  },
+  {
+    "id": 31,
+    "name_ar": "لقمان",
+    "name_en": "Luqman",
+    "type": "Mecquoise",
+    "total_verses": 34
+  },
+  {
+    "id": 32,
+    "name_ar": "السجدة",
+    "name_en": "As-Sajda",
+    "type": "Mecquoise",
+    "total_verses": 30
+  },
+  {
+    "id": 33,
+    "name_ar": "الأحزاب",
+    "name_en": "Al-Ahzab",
+    "type": "Médinoise",
+    "total_verses": 73
+  },
+  {
+    "id": 34,
+    "name_ar": "سبإ",
+    "name_en": "Saba",
+    "type": "Mecquoise",
+    "total_verses": 54
+  },
+  {
+    "id": 35,
+    "name_ar": "فاطر",
+    "name_en": "Fatir",
+    "type": "Mecquoise",
+    "total_verses": 45
+  },
+  {
+    "id": 36,
+    "name_ar": "يس",
+    "name_en": "Ya-Sin",
+    "type": "Mecquoise",
+    "total_verses": 83
+  },
+  {
+    "id": 37,
+    "name_ar": "الصافات",
+    "name_en": "As-Saffat",
+    "type": "Mecquoise",
+    "total_verses": 182
+  },
+  {
+    "id": 38,
+    "name_ar": "ص",
+    "name_en": "Sad",
+    "type": "Mecquoise",
+    "total_verses": 88
+  },
+  {
+    "id": 39,
+    "name_ar": "الزمر",
+    "name_en": "Az-Zumar",
+    "type": "Mecquoise",
+    "total_verses": 75
+  },
+  {
+    "id": 40,
+    "name_ar": "غافر",
+    "name_en": "Ghafir",
+    "type": "Mecquoise",
+    "total_verses": 85
+  },
+  {
+    "id": 41,
+    "name_ar": "فصلت",
+    "name_en": "Fussilat",
+    "type": "Mecquoise",
+    "total_verses": 54
+  },
+  {
+    "id": 42,
+    "name_ar": "الشورى",
+    "name_en": "Ash-Shura",
+    "type": "Mecquoise",
+    "total_verses": 53
+  },
+  {
+    "id": 43,
+    "name_ar": "الزخرف",
+    "name_en": "Az-Zukhruf",
+    "type": "Mecquoise",
+    "total_verses": 89
+  },
+  {
+    "id": 44,
+    "name_ar": "الدخان",
+    "name_en": "Ad-Dukhan",
+    "type": "Mecquoise",
+    "total_verses": 59
+  },
+  {
+    "id": 45,
+    "name_ar": "الجاثية",
+    "name_en": "Al-Jathiya",
+    "type": "Mecquoise",
+    "total_verses": 37
+  },
+  {
+    "id": 46,
+    "name_ar": "الأحقاف",
+    "name_en": "Al-Ahqaf",
+    "type": "Mecquoise",
+    "total_verses": 35
+  },
+  {
+    "id": 47,
+    "name_ar": "محمد",
+    "name_en": "Muhammad",
+    "type": "Médinoise",
+    "total_verses": 38
+  },
+  {
+    "id": 48,
+    "name_ar": "الفتح",
+    "name_en": "Al-Fath",
+    "type": "Médinoise",
+    "total_verses": 29
+  },
+  {
+    "id": 49,
+    "name_ar": "الحجرات",
+    "name_en": "Al-Hujurat",
+    "type": "Médinoise",
+    "total_verses": 18
+  },
+  {
+    "id": 50,
+    "name_ar": "ق",
+    "name_en": "Qaf",
+    "type": "Mecquoise",
+    "total_verses": 45
+  },
+  {
+    "id": 51,
+    "name_ar": "الذاريات",
+    "name_en": "Adh-Dhariyat",
+    "type": "Mecquoise",
+    "total_verses": 60
+  },
+  {
+    "id": 52,
+    "name_ar": "الطور",
+    "name_en": "At-Tur",
+    "type": "Mecquoise",
+    "total_verses": 49
+  },
+  {
+    "id": 53,
+    "name_ar": "النجم",
+    "name_en": "An-Najm",
+    "type": "Mecquoise",
+    "total_verses": 62
+  },
+  {
+    "id": 54,
+    "name_ar": "القمر",
+    "name_en": "Al-Qamar",
+    "type": "Mecquoise",
+    "total_verses": 55
+  },
+  {
+    "id": 55,
+    "name_ar": "الرحمن",
+    "name_en": "Ar-Rahman",
+    "type": "Médinoise",
+    "total_verses": 78
+  },
+  {
+    "id": 56,
+    "name_ar": "الواقعة",
+    "name_en": "Al-Waqi'ah",
+    "type": "Mecquoise",
+    "total_verses": 96
+  },
+  {
+    "id": 57,
+    "name_ar": "الحديد",
+    "name_en": "Al-Hadid",
+    "type": "Médinoise",
+    "total_verses": 29
+  },
+  {
+    "id": 58,
+    "name_ar": "المجادلة",
+    "name_en": "Al-Mujadila",
+    "type": "Médinoise",
+    "total_verses": 22
+  },
+  {
+    "id": 59,
+    "name_ar": "الحشر",
+    "name_en": "Al-Hashr",
+    "type": "Médinoise",
+    "total_verses": 24
+  },
+  {
+    "id": 60,
+    "name_ar": "الممتحنة",
+    "name_en": "Al-Mumtahanah",
+    "type": "Médinoise",
+    "total_verses": 13
+  },
+  {
+    "id": 61,
+    "name_ar": "الصف",
+    "name_en": "As-Saff",
+    "type": "Médinoise",
+    "total_verses": 14
+  },
+  {
+    "id": 62,
+    "name_ar": "الجمعة",
+    "name_en": "Al-Jumu'ah",
+    "type": "Médinoise",
+    "total_verses": 11
+  },
+  {
+    "id": 63,
+    "name_ar": "المنافقون",
+    "name_en": "Al-Munafiqun",
+    "type": "Médinoise",
+    "total_verses": 11
+  },
+  {
+    "id": 64,
+    "name_ar": "التغابن",
+    "name_en": "At-Taghabun",
+    "type": "Médinoise",
+    "total_verses": 18
+  },
+  {
+    "id": 65,
+    "name_ar": "الطلاق",
+    "name_en": "At-Talaq",
+    "type": "Médinoise",
+    "total_verses": 12
+  },
+  {
+    "id": 66,
+    "name_ar": "التحريم",
+    "name_en": "At-Tahrim",
+    "type": "Médinoise",
+    "total_verses": 12
+  },
+  {
+    "id": 67,
+    "name_ar": "الملك",
+    "name_en": "Al-Mulk",
+    "type": "Mecquoise",
+    "total_verses": 30
+  },
+  {
+    "id": 68,
+    "name_ar": "القلم",
+    "name_en": "Al-Qalam",
+    "type": "Mecquoise",
+    "total_verses": 52
+  },
+  {
+    "id": 69,
+    "name_ar": "الحاقة",
+    "name_en": "Al-Haqqah",
+    "type": "Mecquoise",
+    "total_verses": 52
+  },
+  {
+    "id": 70,
+    "name_ar": "المعارج",
+    "name_en": "Al-Ma'arij",
+    "type": "Mecquoise",
+    "total_verses": 44
+  },
+  {
+    "id": 71,
+    "name_ar": "نوح",
+    "name_en": "Nuh",
+    "type": "Mecquoise",
+    "total_verses": 28
+  },
+  {
+    "id": 72,
+    "name_ar": "الجن",
+    "name_en": "Al-Jinn",
+    "type": "Mecquoise",
+    "total_verses": 28
+  },
+  {
+    "id": 73,
+    "name_ar": "المزمل",
+    "name_en": "Al-Muzzammil",
+    "type": "Mecquoise",
+    "total_verses": 20
+  },
+  {
+    "id": 74,
+    "name_ar": "المدثر",
+    "name_en": "Al-Muddathir",
+    "type": "Mecquoise",
+    "total_verses": 56
+  },
+  {
+    "id": 75,
+    "name_ar": "القيامة",
+    "name_en": "Al-Qiyamah",
+    "type": "Mecquoise",
+    "total_verses": 40
+  },
+  {
+    "id": 76,
+    "name_ar": "الإنسان",
+    "name_en": "Al-Insan",
+    "type": "Médinoise",
+    "total_verses": 31
+  },
+  {
+    "id": 77,
+    "name_ar": "المرسلات",
+    "name_en": "Al-Mursalat",
+    "type": "Mecquoise",
+    "total_verses": 50
+  },
+  {
+    "id": 78,
+    "name_ar": "النبأ",
+    "name_en": "An-Naba",
+    "type": "Mecquoise",
+    "total_verses": 40
+  },
+  {
+    "id": 79,
+    "name_ar": "النازعات",
+    "name_en": "An-Nazi'at",
+    "type": "Mecquoise",
+    "total_verses": 46
+  },
+  {
+    "id": 80,
+    "name_ar": "عبس",
+    "name_en": "Abasa",
+    "type": "Mecquoise",
+    "total_verses": 42
+  },
+  {
+    "id": 81,
+    "name_ar": "التكوير",
+    "name_en": "At-Takwir",
+    "type": "Mecquoise",
+    "total_verses": 29
+  },
+  {
+    "id": 82,
+    "name_ar": "الإنفطار",
+    "name_en": "Al-Infitar",
+    "type": "Mecquoise",
+    "total_verses": 19
+  },
+  {
+    "id": 83,
+    "name_ar": "المطففين",
+    "name_en": "Al-Mutaffifin",
+    "type": "Mecquoise",
+    "total_verses": 36
+  },
+  {
+    "id": 84,
+    "name_ar": "الإنشقاق",
+    "name_en": "Al-Inshiqaq",
+    "type": "Mecquoise",
+    "total_verses": 25
+  },
+  {
+    "id": 85,
+    "name_ar": "البروج",
+    "name_en": "Al-Buruj",
+    "type": "Mecquoise",
+    "total_verses": 22
+  },
+  {
+    "id": 86,
+    "name_ar": "الطارق",
+    "name_en": "At-Tariq",
+    "type": "Mecquoise",
+    "total_verses": 17
+  },
+  {
+    "id": 87,
+    "name_ar": "الأعلى",
+    "name_en": "Al-A'la",
+    "type": "Mecquoise",
+    "total_verses": 19
+  },
+  {
+    "id": 88,
+    "name_ar": "الغاشية",
+    "name_en": "Al-Ghashiyah",
+    "type": "Mecquoise",
+    "total_verses": 26
+  },
+  {
+    "id": 89,
+    "name_ar": "الفجر",
+    "name_en": "Al-Fajr",
+    "type": "Mecquoise",
+    "total_verses": 30
+  },
+  {
+    "id": 90,
+    "name_ar": "البلد",
+    "name_en": "Al-Balad",
+    "type": "Mecquoise",
+    "total_verses": 20
+  },
+  {
+    "id": 91,
+    "name_ar": "الشمس",
+    "name_en": "Ash-Shams",
+    "type": "Mecquoise",
+    "total_verses": 15
+  },
+  {
+    "id": 92,
+    "name_ar": "الليل",
+    "name_en": "Al-Layl",
+    "type": "Mecquoise",
+    "total_verses": 21
+  },
+  {
+    "id": 93,
+    "name_ar": "الضحى",
+    "name_en": "Ad-Duha",
+    "type": "Mecquoise",
+    "total_verses": 11
+  },
+  {
+    "id": 94,
+    "name_ar": "الشرح",
+    "name_en": "Ash-Sharh",
+    "type": "Mecquoise",
+    "total_verses": 8
+  },
+  {
+    "id": 95,
+    "name_ar": "التين",
+    "name_en": "At-Tin",
+    "type": "Mecquoise",
+    "total_verses": 8
+  },
+  {
+    "id": 96,
+    "name_ar": "العلق",
+    "name_en": "Al-Alaq",
+    "type": "Mecquoise",
+    "total_verses": 19
+  },
+  {
+    "id": 97,
+    "name_ar": "القدر",
+    "name_en": "Al-Qadr",
+    "type": "Mecquoise",
+    "total_verses": 5
+  },
+  {
+    "id": 98,
+    "name_ar": "البينة",
+    "name_en": "Al-Bayyinah",
+    "type": "Médinoise",
+    "total_verses": 8
+  },
+  {
+    "id": 99,
+    "name_ar": "الزلزلة",
+    "name_en": "Az-Zalzalah",
+    "type": "Médinoise",
+    "total_verses": 8
+  },
+  {
+    "id": 100,
+    "name_ar": "العاديات",
+    "name_en": "Al-Adiyat",
+    "type": "Mecquoise",
+    "total_verses": 11
+  },
+  {
+    "id": 101,
+    "name_ar": "القارعة",
+    "name_en": "Al-Qari'ah",
+    "type": "Mecquoise",
+    "total_verses": 11
+  },
+  {
+    "id": 102,
+    "name_ar": "التكاثر",
+    "name_en": "At-Takathur",
+    "type": "Mecquoise",
+    "total_verses": 8
+  },
+  {
+    "id": 103,
+    "name_ar": "العصر",
+    "name_en": "Al-Asr",
+    "type": "Mecquoise",
+    "total_verses": 3
+  },
+  {
+    "id": 104,
+    "name_ar": "الهمزة",
+    "name_en": "Al-Humazah",
+    "type": "Mecquoise",
+    "total_verses": 9
+  },
+  {
+    "id": 105,
+    "name_ar": "الفيل",
+    "name_en": "Al-Fil",
+    "type": "Mecquoise",
+    "total_verses": 5
+  },
+  {
+    "id": 106,
+    "name_ar": "قريش",
+    "name_en": "Quraysh",
+    "type": "Mecquoise",
+    "total_verses": 4
+  },
+  {
+    "id": 107,
+    "name_ar": "الماعون",
+    "name_en": "Al-Ma'un",
+    "type": "Mecquoise",
+    "total_verses": 7
+  },
+  {
+    "id": 108,
+    "name_ar": "الكوثر",
+    "name_en": "Al-Kawthar",
+    "type": "Mecquoise",
+    "total_verses": 3
+  },
+  {
+    "id": 109,
+    "name_ar": "الكافرون",
+    "name_en": "Al-Kafirun",
+    "type": "Mecquoise",
+    "total_verses": 6
+  },
+  {
+    "id": 110,
+    "name_ar": "النصر",
+    "name_en": "An-Nasr",
+    "type": "Médinoise",
+    "total_verses": 3
+  },
+  {
+    "id": 111,
+    "name_ar": "المسد",
+    "name_en": "Al-Masad",
+    "type": "Mecquoise",
+    "total_verses": 5
+  },
+  {
+    "id": 112,
+    "name_ar": "الإخلاص",
+    "name_en": "Al-Ikhlas",
+    "type": "Mecquoise",
+    "total_verses": 4
+  },
+  {
+    "id": 113,
+    "name_ar": "الفلق",
+    "name_en": "Al-Falaq",
+    "type": "Mecquoise",
+    "total_verses": 5
+  },
+  {
+    "id": 114,
+    "name_ar": "الناس",
+    "name_en": "An-Nas",
+    "type": "Mecquoise",
+    "total_verses": 6
+  }
+]
