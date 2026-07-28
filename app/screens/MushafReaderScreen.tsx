@@ -679,7 +679,10 @@ export default function MushafReaderScreen() {
                 maxToRenderPerBatch={2}
                 windowSize={3}
                 initialNumToRender={1}
-                removeClippedSubviews={Platform.OS === 'android'}
+                // removeClippedSubviews corrompt la hierarchie de vues sous Fabric
+                // (ReactClippingViewManager -> "child already has a parent") et fait
+                // planter l'app sur Android. Ne pas reactiver.
+                removeClippedSubviews={false}
                 decelerationRate="fast"
                 snapToInterval={width}
                 snapToAlignment="start"

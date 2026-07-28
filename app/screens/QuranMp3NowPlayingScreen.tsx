@@ -23,7 +23,10 @@ export default function QuranMp3NowPlayingScreen() {
 
   const playbackState = usePlaybackState();
   const isPlaying = playbackState?.state === State.Playing;
-  const isBuffering = playbackState?.state === State.Buffering;
+  // State.Loading = chargement initial de la piste, State.Buffering = remise en
+  // tampon en cours de lecture. Les deux doivent afficher l'indicateur d'attente.
+  const isBuffering =
+    playbackState?.state === State.Buffering || playbackState?.state === State.Loading;
   const progress = useProgress(500);
 
   useEffect(() => {
@@ -56,7 +59,10 @@ export default function QuranMp3NowPlayingScreen() {
   const reciterImage = reciter ? curatedReciters.find((r) => r.id === reciter.id)?.image : null;
 
   const togglePlay = async () => {
-    if (isPlaying) {
+    // Pendant Loading/Buffering la lecture est deja demandee : le bouton doit
+    // mettre en pause, sinon un appui relance play() et l'utilisateur ne peut
+    // plus arreter une sourate qui met du temps a charger.
+    if (isPlaying || isBuffering) {
       await TrackPlayer.pause();
     } else {
       await TrackPlayer.play();

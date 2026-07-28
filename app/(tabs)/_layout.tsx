@@ -1,11 +1,9 @@
 import { FontAwesome5, Ionicons } from '@expo/vector-icons';
-import { Tabs, useRouter } from 'expo-router';
+import { Tabs } from 'expo-router';
 import React from 'react';
 import { Colors } from '../../constants/Colors';
 
 export default function TabsLayout() {
-  const router = useRouter();
-
   return (
     <Tabs
       initialRouteName="coran"
@@ -31,12 +29,6 @@ export default function TabsLayout() {
         options={{
           title: 'Accueil',
           tabBarIcon: ({ color, size }) => <Ionicons name="home" size={size} color={color} />,
-        }}
-        listeners={{
-          tabPress: (e) => {
-            e.preventDefault();
-            router.back();
-          },
         }}
       />
       <Tabs.Screen
