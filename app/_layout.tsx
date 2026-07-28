@@ -3,6 +3,7 @@ import { useFonts } from 'expo-font';
 import { Stack } from "expo-router";
 import * as SplashScreen from 'expo-splash-screen';
 import { useEffect } from 'react';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 import { notificationService } from '../services/NotificationService';
 import { ramadanService } from '../services/RamadanService';
@@ -85,8 +86,10 @@ export default function RootLayout() {
   }
 
   return (
-    <AudioProvider>
-      <Stack screenOptions={{ headerShown: false }} />
-    </AudioProvider>
+    <GestureHandlerRootView style={{ flex: 1 }}>
+      <AudioProvider>
+        <Stack screenOptions={{ headerShown: false }} />
+      </AudioProvider>
+    </GestureHandlerRootView>
   );
 }

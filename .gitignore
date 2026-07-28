@@ -10,6 +10,9 @@ web-build/
 expo-env.d.ts
 
 # Native
+# android/ et ios/ sont generes par `expo prebuild` (workflow CNG) : ne pas versionner.
+/android
+/ios
 .kotlin/
 *.orig.*
 *.jks
