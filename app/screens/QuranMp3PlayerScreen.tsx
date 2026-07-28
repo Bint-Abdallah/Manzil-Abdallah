@@ -16,7 +16,9 @@ export default function QuranMp3PlayerScreen() {
 
   const playbackState = usePlaybackState();
   const isPlaying = playbackState?.state === State.Playing;
-  const isBuffering = playbackState?.state === State.Buffering;
+  // Idem QuranMp3NowPlayingScreen : Loading (chargement initial) compte aussi.
+  const isBuffering =
+    playbackState?.state === State.Buffering || playbackState?.state === State.Loading;
 
   const [currentTrackId, setCurrentTrackId] = useState<string | null>(null);
 
